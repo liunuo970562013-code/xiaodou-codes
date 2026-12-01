@@ -1,0 +1,4 @@
+config.local.bat
+posts.json
+logs/
+__pycache__/
